@@ -1,0 +1,10 @@
+# S2_LIST_02.py
+def unique(values):
+  result = []
+  for v in values:
+    if v not in result:
+      result.append(v)
+  return result
+
+
+print(unique([1, 2, 2, 3, 1, 4]))
